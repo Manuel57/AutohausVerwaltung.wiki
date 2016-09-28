@@ -12,5 +12,5 @@ Android App: für den Kunden -> anmelden. Bei nötiger Reparatur wird in der App
 
 Alles wird in einer Oracle Datenbank verwaltet (Kunden, Lager der Werkstätte, normale Lager, Werkstattstermine, Servicetermine der Kunden, Entfernungen und Standorte als Geoobjekt ,…). Zwischenschaltung von Web-Services zwischen DB und Apps.
 
-![as](https://drive.google.com/drive/folders/0B3iP4FDe-OG0WWV0Q2t3LUNCaVU)
+<img src="https://drive.google.com/file/d/0B3iP4FDe-OG0MC1XbmtBUm5fQUk/view?usp=sharing"/>
 
