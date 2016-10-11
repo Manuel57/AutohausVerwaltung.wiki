@@ -1,11 +1,11 @@
 #Erledigte Aufgaben
 * Überlegung der Datenstruktur
 * Erstellung des ERD
-* Logisches Model
-* Physisches Model
+* Logisches Modell (Graphisch & Textuell)
+* Physisches Modell
 
 # Ausstehende Aufgaben
-* Nachtragen der GEO-Objekte bei den create tables
-* Definierung von Meilensteine
+* Nachtragen der GEO-Objekte im Physischem Modell
+* Definierung von Meilensteinen
 * Arbeitspakete bestimmen
  
