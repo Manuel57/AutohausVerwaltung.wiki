@@ -37,7 +37,6 @@ Verwawaltung f체r Autoh채user, welche Werkst채tten und Lager besitzen. Kunden k�
 <ul>
 <li>WPF Application f체r Lagervewaltung
  <ul><li>Nachbestellungen t채tigen</li>
-<li>Verwaltung der Verk채ufe</li>
 <li>N채hestes Zentrallager finden</li>
 <li>Information bei kritischem Lagerbestand</li></ul>
 </li>
