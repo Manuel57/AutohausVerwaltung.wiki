@@ -6,6 +6,8 @@
 
 #Noch zu erledigen
 
-* Physisches Modell
-* Tabellen erstellen
-* Inserts
+* ERD änderungen
+* Logisches Modell Neu
+* (Physisches Modell)
+* (Tabellen erstellen)
+* (Inserts)
