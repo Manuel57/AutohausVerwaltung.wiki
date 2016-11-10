@@ -7,8 +7,9 @@
 * Start Benutzerverwaltung
 
 #20.12.2016
-* Lagerverwaltung fertig (DAL- Huber, PL/BL - Lackenbucher)
-* Benutzerverwaltung fertig (DAL- Lackenbucher, PL/BL - Huber)
+* DAL Library (Huber, Lackenbucher)
+* Lagerverwaltung fertig (PL - Huber, BL - Lackenbucher)
+* Benutzerverwaltung fertig (PL - Lackenbucher, BL - Huber)
 
 #17.1.2017
 * Programm für Werkstatt komplett fertig
