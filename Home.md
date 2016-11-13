@@ -6,7 +6,8 @@
 ## Ziel
 
 Verwaltung für Autohäuser, welche Werkstätten und Lager besitzen. Kunden können sich via Android App oder Desktopanwendung für nötige Reparaturen anmelden und Service Termine vereinbaren. Den Kunden wird außerdem der Weg zur nächsten Werkstatt angezeigt.
-
+# Achtung!
+## Bild nicht aktuell! C# Anwendungen verwenden keinen Webservice für DB Zugriffe
 ***
 
 ## Veranschaulichung
