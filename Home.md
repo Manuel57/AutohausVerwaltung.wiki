@@ -35,6 +35,7 @@ Verwaltung für Autohäuser, welche Werkstätten und Lager besitzen. Kunden kön
 
 ## C&nbsp;#&nbsp;
 <ul>
+<li>Data Access layer using NHibernate</li>
 <li>WPF Application für Lagervewaltung
  <ul><li>Nachbestellungen tätigen</li>
 <li>Nähestes Zentrallager finden</li>
