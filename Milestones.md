@@ -1,4 +1,4 @@
-Wöchentlich definierte Fortschritte unter issues -> milestones (Diese sind nicht zu 100% genau, es könnte eine spätere Funktion mit einer laut Meilensteinen früheren Funktion getauscht werden)
+
 
 # 25.10.2016
 * Erstellung der Tabellen
