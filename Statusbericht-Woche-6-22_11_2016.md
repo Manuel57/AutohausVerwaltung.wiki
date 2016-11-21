@@ -1,7 +1,7 @@
 # Erledigte Aufgaben
-## Mapping 
-## Komplexere Funktionen
+* Mapping 
+* Komplexere Funktionen
 
 # Noch zu erledigen
-## Mapping vervollständigen
-## Details
+* Mapping vervollständigen
+* Details
