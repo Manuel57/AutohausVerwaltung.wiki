@@ -15,7 +15,7 @@ schönes gui design in Lagerverwaltung und Benutzerverwaltung
 # Erledigte Aufgaben
 * LV GUI
 * LV BL
-* Geomaps mit statischen Testdaten (funktioniert in WPF Browser noch nicht)
+* Geomaps mit statischen Testdaten 
 
 # Erledigt in Iteration 2
 ## Benutzerwaltung
