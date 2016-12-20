@@ -28,12 +28,12 @@ schönes gui design in Lagerverwaltung und Benutzerverwaltung
 * Library für implementierungen, welche von mehreren C# Projekts benötigt werden
 ## Lagerverwaltung 
 * GUI Aufbau
-* GUI Grundfunktionen (noch kein sdo_geometry eimsatz)
+* GUI Grundfunktionen (noch kein sdo_geometry einsatz)
 * BL Mapping (noch nicht vollständig)
 * BL notwendige Manager
 
 # Ziele
 * bis 10.1.2017 verschobene Features, Werkstatt Anwendung
-* bis 17.1.2017 Allianz c# Anwendungen finished und getestet inkl. unit testing
-* danach Webserviceund
+* bis 17.1.2017 Alle c# Anwendungen finished und getestet (inkl. unit testing)
+* danach Webservice und
 * java FX Anwendungen (oder Android Anwendung) bis Feber
