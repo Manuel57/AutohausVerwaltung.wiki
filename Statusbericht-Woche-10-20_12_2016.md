@@ -7,7 +7,7 @@ Aufgrund eines großen Problems mit dem NHibernate mapping, welches unsere volle
 Zuerst investierten wir Zeit in die Fehlersuche beim mapping, da wir dachten, dass es dabei ein Problem gibt. Allerdings stellte sich heraus, dass dies ein Problem in der Datenbank war. 
 * GUI Problem - zugriff auf Button in listview nicht möglich
 
-# Features die bis spätestens 10.1 nachgeholt werden
+# Features, die bis spätestens 10.1 nachgeholt werden
 sdo_geometry einsatz in Lagerverwaltung
 bugfix Lagerverwaltung
 schönes gui design in Lagerverwaltung und Benutzerverwaltung
@@ -18,7 +18,8 @@ schönes gui design in Lagerverwaltung und Benutzerverwaltung
 * Geomaps mit statischen Testdaten (funktioniert in WPF Browser noch nicht)
 
 # Erledigt in Iteration 2
-## Benutzerwaltung* Mapping vollständig (funktionierend) 
+## Benutzerwaltung
+* Mapping vollständig (funktionierend) 
 * Businesslogic vollständig implementiert 
 * Rechnungsstellung (PDF Datei erstellen)
 * Oracle docs
