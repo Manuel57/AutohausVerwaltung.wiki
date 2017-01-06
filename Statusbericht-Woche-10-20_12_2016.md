@@ -34,6 +34,6 @@ schönes gui design in Lagerverwaltung und Benutzerverwaltung
 
 # Ziele
 * bis 10.1.2017 verschobene Features, Werkstatt Anwendung
-* bis 17.1.2017 Alle c# Anwendungen finished und getestet (inkl. unit testing)
+* bis 17.1.2017 Alle c# Anwendungen finished und getestet
 * danach Webservice und
 * java FX Anwendungen (oder Android Anwendung) bis Feber
