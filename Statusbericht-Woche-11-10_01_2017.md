@@ -6,6 +6,7 @@
 * Bugfixes Database
 * Bugfixes BV
 * Bugfixes LV
+* DB inserts
 
 # Zu erledigen
 * Werkstatt BL+ PL fertig stellen
