@@ -18,8 +18,8 @@
 
 #28.2.2017
 * Fx Anwendung für Kunden 
-* Start Android??
+* Start Android
 
 #28.3.2017
-* Android App für Kunden (Noch nicht definiert da Android noch nicht erlernt)
-* Web-Service? (Noch nicht definiert da Web-Services noch nicht erlernt)
+* Android App für Kunden 
+* Web-Service
